@@ -9,9 +9,9 @@ services:
     healthCheckPath: / # Changed from /health to match our code
     envVars:
       - key: MINECRAFT_HOST
-        value: "gameplanet.aternos.me" # You can put the default here or set in dashboard
+        value: "sg-sgp13.tryaltare.ai" # You can put the default here or set in dashboard
       - key: MINECRAFT_PORT
-        value: "16548"
+        value: "25207"
       - key: MINECRAFT_USERNAME
         value: "Placer"
       - key: MINECRAFT_VERSION

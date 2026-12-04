@@ -26,8 +26,8 @@ try {
 }
 
 const botOptions = {
-  host: "sg-sgp13.tryaltare.ai", 
-  port: 25207,                   // Forced explicit port
+  host: "sg-sgp04.altare.global", 
+  port: 25515,                   // Forced explicit port
   username: process.env.MINECRAFT_USERNAME || "Placer",
   version: "1.21.1",
   auth: "offline",
